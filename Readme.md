@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **chadbuffer is retired.** It was rewritten in sBPF assembly as **[nanobuffer](https://github.com/blueshift-gg/nanobuffer)**, a shared, permissionless buffer program at `Buffer3k6hFxooeC7KURTBGgbqxdMaFZfDtuiSpfmk1f`, and **sigmabuffer**, your own copy with one writer compiled in.
+>
+> - Rust: [`nanobuffer`](https://crates.io/crates/nanobuffer), [`sigmabuffer`](https://crates.io/crates/sigmabuffer)
+> - TypeScript: `@blueshift-gg/nanobuffer`, `@blueshift-gg/sigmabuffer`
+> - Site: https://nanobuffer.blueshift.gg
+>
+> This repository is archived and kept for reference only.
+
 # chadbuffer
 
 Ever find yourself having to put a lot of data onchain really fast? Use a chadbuffer!
